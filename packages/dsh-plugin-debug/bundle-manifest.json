@@ -168,8 +168,8 @@
   },
   "files": {
     "package.json": {
-      "bytes": 3938,
-      "sha256": "1c3132ded4a30c9a5149944eaae35f66d12aeaf27ab0c1d383bc7ed620f4c0a9"
+      "bytes": 3929,
+      "sha256": "7d9f4a2ecac86521002649e9be75f167634d37bb9426950e6f8fb52cd9185972"
     },
     "cordis.patch.yml": {
       "bytes": 242,
